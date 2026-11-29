@@ -56,13 +56,43 @@ def extract_zip_text(path, members):
     return "\n".join(out)
 
 
+def text_score(t: str) -> float:
+    """Lower is better: little whitespace padding, few one-letter fragments,
+    longer words (word splitting is the usual failure mode)."""
+    toks = t.split()
+    if not toks:
+        return 1e9
+    single = sum(1 for x in toks if len(x) == 1) / len(toks)
+    space = t.count(" ") / max(len(t), 1)
+    avg = sum(len(x) for x in toks) / len(toks)
+    return 200 * space + 100 * single - 5 * avg + t.count("\ufffd")
+
+
+def pdf_text(path: Path) -> str:
+    """Try pypdf and both pdftotext modes; keep the cleanest text."""
+    candidates = []
+    try:
+        from pypdf import PdfReader  # pure python, best for Bengali PDFs
+        reader = PdfReader(str(path))
+        candidates.append("".join((p.extract_text() or "") for p in reader.pages))
+    except Exception:  # noqa: BLE001
+        pass
+    for args in (["-enc", "UTF-8"], ["-layout", "-enc", "UTF-8"]):
+        r = subprocess.run(["pdftotext", *args, str(path), "-"],
+                           capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip():
+            candidates.append(r.stdout)
+    candidates = [c for c in candidates if c and c.strip()]
+    if not candidates:
+        return ""
+    return min(candidates, key=text_score)
+
+
 def extract_text(path: Path) -> str:
     ext = path.suffix.lower()
     try:
         if ext == ".pdf":
-            r = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(path), "-"],
-                               capture_output=True, text=True)
-            return r.stdout if r.returncode == 0 else ""
+            return pdf_text(path)
         if ext == ".docx":
             return extract_zip_text(path, [r"word/document\.xml", r"word/(footnotes|endnotes)\.xml"])
         if ext == ".pptx":
