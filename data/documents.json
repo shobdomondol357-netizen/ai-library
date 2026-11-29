@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "slug": "how-this-library-works",
+    "title": "কীভাবে এই লাইব্রেরি কাজ করে",
+    "title_en": "How this library works",
+    "description": "এই সাইট কী, কীভাবে ফাইল যোগ হয়, আর যেকোনো AI কীভাবে এখান থেকে তথ্য পড়বে — সব এক জায়গায়।",
+    "type": "md",
+    "ext": ".md",
+    "mime": "text/markdown",
+    "size": 4775,
+    "sha256": "bdac63caac1a176df607a9b27ca68d8b0b65c188067b47d7a2e050cbdffbafc9",
+    "uploaded": "2026-11-29",
+    "lang": "bn",
+    "tags": [
+      "গাইড",
+      "AI",
+      "নির্দেশনা"
+    ],
+    "file_name": "how-this-library-works.md",
+    "download_url": "https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/how-this-library-works.md",
+    "text_file": "text/how-this-library-works.txt",
+    "chunks": [
+      "chunks/how-this-library-works/0001.txt"
+    ]
+  }
+]
