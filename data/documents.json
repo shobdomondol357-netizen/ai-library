@@ -22,23 +22,5 @@
     "chunks": [
       "chunks/how-this-library-works/0001.txt"
     ]
-  },
-  {
-    "slug": "pipeline-test",
-    "title": "TEST FILE (মুছবে)",
-    "title_en": "pipeline-test",
-    "description": "অপলোড পরীক্ষা",
-    "type": "bin",
-    "ext": ".bin",
-    "mime": "application/octet-stream",
-    "size": 3000000,
-    "sha256": "478c02f3dbf07d849615de6015682ecff1414c528c7d1e747a928cf3033fcd39",
-    "uploaded": "2026-11-29",
-    "lang": "bn",
-    "tags": [],
-    "file_name": "pipeline-test.bin",
-    "download_url": "https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/pipeline-test.bin",
-    "text_file": null,
-    "chunks": []
   }
 ]

@@ -12,4 +12,3 @@ Sitemap: https://shobdomondol357-netizen.github.io/ai-library/sitemap.xml
 ## Documents
 
 - [কীভাবে এই লাইব্রেরি কাজ করে](https://shobdomondol357-netizen.github.io/ai-library/docs/how-this-library-works.html): এই সাইট কী, কীভাবে ফাইল যোগ হয়, আর যেকোনো AI কীভাবে এখান থেকে তথ্য পড়বে — সব এক জায়গায়। [file](https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/how-this-library-works.md) [text](https://shobdomondol357-netizen.github.io/ai-library/text/how-this-library-works.txt)
-- [TEST FILE (মুছবে)](https://shobdomondol357-netizen.github.io/ai-library/docs/pipeline-test.html): অপলোড পরীক্ষা [file](https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/pipeline-test.bin)

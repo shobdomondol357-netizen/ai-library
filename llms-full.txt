@@ -63,12 +63,3 @@ AI সহজেই পড়তে পারে। এছাড়া আছে:
 
 এই লাইব্রেরিটি সম্পূর্ণ বিনামূল্যে চলে: GitHub Pages সাইট চালায়, GitHub Releases
 বড় ফাইল রাখে। কোনো সার্ভার ভাড়া নেই, তাই কোনো মাসিক বিল নেই।
-
-======================================================================
-# TEST FILE (মুছবে)
-অপলোড পরীক্ষা
-URL: https://shobdomondol357-netizen.github.io/ai-library/docs/pipeline-test.html
-File: https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/pipeline-test.bin
-======================================================================
-
-(এই ফাইলটি টেক্সট হিসেবে পাওয়া যাচ্ছে না — ডাউনলোড লিংক দেখো।)
