@@ -1,7 +1,7 @@
 {
   "site": "আমার তথ্যভান্ডার",
   "url": "https://shobdomondol357-netizen.github.io/ai-library",
-  "count": 1,
+  "count": 2,
   "documents": [
     {
       "slug": "how-this-library-works",
@@ -24,6 +24,22 @@
         "https://shobdomondol357-netizen.github.io/ai-library/chunks/how-this-library-works/0001.txt"
       ],
       "sha256": "bdac63caac1a176df607a9b27ca68d8b0b65c188067b47d7a2e050cbdffbafc9"
+    },
+    {
+      "slug": "pipeline-test",
+      "title": "TEST FILE (মুছবে)",
+      "title_en": "pipeline-test",
+      "description": "অপলোড পরীক্ষা",
+      "type": "bin",
+      "size": 3000000,
+      "uploaded": "2026-11-29",
+      "tags": [],
+      "lang": "bn",
+      "download_url": "https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/pipeline-test.bin",
+      "page_url": "https://shobdomondol357-netizen.github.io/ai-library/docs/pipeline-test.html",
+      "text_url": null,
+      "chunks": [],
+      "sha256": "478c02f3dbf07d849615de6015682ecff1414c528c7d1e747a928cf3033fcd39"
     }
   ]
 }
