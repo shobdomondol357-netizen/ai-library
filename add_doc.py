@@ -168,6 +168,17 @@ def human(n):
         n /= 1024
 
 
+def upload_release(path: Path, asset: str):
+    try:
+        run(["gh", "release", "view", TAG, "-R", f"{OWNER}/{REPO}"])
+    except subprocess.CalledProcessError:
+        run(["gh", "release", "create", TAG, "-R", f"{OWNER}/{REPO}",
+             "--title", "Library files", "--notes",
+             "Original files of the AI Library. Public downloads, no login."])
+    run(["gh", "release", "upload", TAG, str(path) + f"#{asset}",
+         "-R", f"{OWNER}/{REPO}", "--clobber"])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("file")
@@ -176,6 +187,8 @@ def main():
     ap.add_argument("--desc", default="")
     ap.add_argument("--tags", default="")
     ap.add_argument("--lang", default="bn")
+    ap.add_argument("--text", default="", help="use this text file instead of extracting")
+    ap.add_argument("--skip-upload", action="store_true", help="asset is already on the release")
     ap.add_argument("--no-push", action="store_true")
     args = ap.parse_args()
 
@@ -208,7 +221,10 @@ def main():
 
     # 2. text
     print("• extracting text …")
-    text = clean_text(extract_text(local_copy))
+    if args.text:
+        text = clean_text(Path(args.text).read_text(encoding="utf-8", errors="replace"))
+    else:
+        text = clean_text(extract_text(local_copy))
     text_file = None
     chunks = []
     if text:
@@ -229,15 +245,9 @@ def main():
         print("  no text could be extracted")
 
     # 3. upload to the release
-    print("• uploading to GitHub release …")
-    try:
-        run(["gh", "release", "view", TAG, "-R", f"{OWNER}/{REPO}"])
-    except subprocess.CalledProcessError:
-        run(["gh", "release", "create", TAG, "-R", f"{OWNER}/{REPO}",
-             "--title", "Library files", "--notes",
-             "Original files of the AI Library. Public downloads, no login."])
-    run(["gh", "release", "upload", TAG, str(local_copy) + f"#{asset}",
-         "-R", f"{OWNER}/{REPO}", "--clobber"])
+    if not args.skip_upload:
+        print("• uploading to GitHub release …")
+        upload_release(local_copy, asset)
 
     # 4. metadata
     entry = {

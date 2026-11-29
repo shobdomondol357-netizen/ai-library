@@ -12,3 +12,4 @@ Sitemap: https://shobdomondol357-netizen.github.io/ai-library/sitemap.xml
 ## Documents
 
 - [কীভাবে এই লাইব্রেরি কাজ করে](https://shobdomondol357-netizen.github.io/ai-library/docs/how-this-library-works.html): এই সাইট কী, কীভাবে ফাইল যোগ হয়, আর যেকোনো AI কীভাবে এখান থেকে তথ্য পড়বে — সব এক জায়গায়। [file](https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/how-this-library-works.md) [text](https://shobdomondol357-netizen.github.io/ai-library/text/how-this-library-works.txt)
+- [HSC হিসাববিজ্ঞান ১ম পত্র (NCTB অনুমোদিত)](https://shobdomondol357-netizen.github.io/ai-library/docs/hsc-accounting-1st-paper.html): একাদশ-দ্বাদশ শ্রেণির হিসাববিজ্ঞান প্রথম পত্রের পূর্ণাঙ্গ পাঠ্যবই (NCTB অনুমোদিত), স্ক্যান করা ১২৩৯ পৃষ্ঠা। [file](https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/hsc-accounting-1st-paper.pdf)

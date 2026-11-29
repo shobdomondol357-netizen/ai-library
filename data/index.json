@@ -1,7 +1,7 @@
 {
   "site": "আমার তথ্যভান্ডার",
   "url": "https://shobdomondol357-netizen.github.io/ai-library",
-  "count": 1,
+  "count": 2,
   "documents": [
     {
       "slug": "how-this-library-works",
@@ -24,6 +24,27 @@
         "https://shobdomondol357-netizen.github.io/ai-library/chunks/how-this-library-works/0001.txt"
       ],
       "sha256": "bdac63caac1a176df607a9b27ca68d8b0b65c188067b47d7a2e050cbdffbafc9"
+    },
+    {
+      "slug": "hsc-accounting-1st-paper",
+      "title": "HSC হিসাববিজ্ঞান ১ম পত্র (NCTB অনুমোদিত)",
+      "title_en": "HSC Accounting 1st Paper",
+      "description": "একাদশ-দ্বাদশ শ্রেণির হিসাববিজ্ঞান প্রথম পত্রের পূর্ণাঙ্গ পাঠ্যবই (NCTB অনুমোদিত), স্ক্যান করা ১২৩৯ পৃষ্ঠা।",
+      "type": "pdf",
+      "size": 350486194,
+      "uploaded": "2026-11-29",
+      "tags": [
+        "HSC",
+        "হিসাববিজ্ঞান",
+        "পাঠ্যবই",
+        "NCTB"
+      ],
+      "lang": "bn",
+      "download_url": "https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/hsc-accounting-1st-paper.pdf",
+      "page_url": "https://shobdomondol357-netizen.github.io/ai-library/docs/hsc-accounting-1st-paper.html",
+      "text_url": null,
+      "chunks": [],
+      "sha256": "ecde22113c75c324ca3056950ee3e780143ca1324fec82966fdd5c75d4783897"
     }
   ]
 }

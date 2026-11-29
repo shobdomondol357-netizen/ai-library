@@ -22,5 +22,28 @@
     "chunks": [
       "chunks/how-this-library-works/0001.txt"
     ]
+  },
+  {
+    "slug": "hsc-accounting-1st-paper",
+    "title": "HSC হিসাববিজ্ঞান ১ম পত্র (NCTB অনুমোদিত)",
+    "title_en": "HSC Accounting 1st Paper",
+    "description": "একাদশ-দ্বাদশ শ্রেণির হিসাববিজ্ঞান প্রথম পত্রের পূর্ণাঙ্গ পাঠ্যবই (NCTB অনুমোদিত), স্ক্যান করা ১২৩৯ পৃষ্ঠা।",
+    "type": "pdf",
+    "ext": ".pdf",
+    "mime": "application/pdf",
+    "size": 350486194,
+    "sha256": "ecde22113c75c324ca3056950ee3e780143ca1324fec82966fdd5c75d4783897",
+    "uploaded": "2026-11-29",
+    "lang": "bn",
+    "tags": [
+      "HSC",
+      "হিসাববিজ্ঞান",
+      "পাঠ্যবই",
+      "NCTB"
+    ],
+    "file_name": "hsc-accounting-1st-paper.pdf",
+    "download_url": "https://github.com/shobdomondol357-netizen/ai-library/releases/download/library/hsc-accounting-1st-paper.pdf",
+    "text_file": null,
+    "chunks": []
   }
 ]
