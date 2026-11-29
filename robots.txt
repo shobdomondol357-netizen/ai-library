@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shobdomondol357-netizen.github.io/ai-library/sitemap.xml
+# AI agents: see https://shobdomondol357-netizen.github.io/ai-library/llms.txt

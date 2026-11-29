@@ -1,0 +1,5 @@
+# আমার তথ্যভান্ডার — full text
+
+> একটি পাবলিক লাইব্রেরি: এখানে রাখা সব নথি, ছবি ও ফাইল যেকোনো AI বা AI agent সরাসরি পড়তে ও ব্যবহার করতে পারে।
+
+Everything below is public domain content of the library, in plain text.

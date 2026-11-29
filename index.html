@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>আমার তথ্যভান্ডার — পাবলিক AI লাইব্রেরি</title>
+<meta name="description" content="একটি পাবলিক লাইব্রেরি: এখানে রাখা সব নথি, ছবি ও ফাইল যেকোনো AI বা AI agent সরাসরি পড়তে ও ব্যবহার করতে পারে।">
+<link rel="canonical" href="https://shobdomondol357-netizen.github.io/ai-library/">
+<meta property="og:title" content="আমার তথ্যভান্ডার — পাবলিক AI লাইব্রেরি">
+<meta property="og:description" content="একটি পাবলিক লাইব্রেরি: এখানে রাখা সব নথি, ছবি ও ফাইল যেকোনো AI বা AI agent সরাসরি পড়তে ও ব্যবহার করতে পারে।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shobdomondol357-netizen.github.io/ai-library/">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "আমার তথ্যভান্ডার", "description": "একটি পাবলিক লাইব্রেরি: এখানে রাখা সব নথি, ছবি ও ফাইল যেকোনো AI বা AI agent সরাসরি পড়তে ও ব্যবহার করতে পারে।", "url": "https://shobdomondol357-netizen.github.io/ai-library/", "inLanguage": "bn", "hasPart": []}</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><span class="logo">📚</span> আমার তথ্যভান্ডার</div>
+    <h1>তোমার তথ্য, <span class="accent">সব AI-এর জন্য খোলা</span></h1>
+    <p class="lead">এখানে রাখা প্রতিটি নথি, ছবি ও ফাইল পাবলিক। ChatGPT, Gemini, Claude বা যেকোনো AI agent সরাসরি এখান থেকে পড়তে ও তথ্য নিতে পারে — কোনো লগইন বা লিমিট নেই।</p>
+    <div class="stats">
+      <div class="stat"><strong>0</strong><span>নথি</span></div>
+      <div class="stat"><strong>0 B</strong><span>মোট আকার</span></div>
+      <div class="stat"><strong>১ GB</strong><span>প্রতি ফাইল</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="খোঁজো — নাম, বিষয় বা ট্যাগ…" aria-label="খোঁজো">
+    <span id="count" class="count"></span>
+  </div>
+  <section id="list" class="grid">
+      <div class="empty">
+        <p class="empty-emoji">📚</p>
+        <h2>এখনো কোনো নথি নেই</h2>
+        <p>বাডির চ্যাটে যেকোনো ফাইল পাঠাও — আমি এখানে যোগ করে দেব।</p>
+      </div></section>
+
+  <section class="ai-box">
+    <h2>🤖 AI-কে যেভাবে ব্যবহার করতে বলবে</h2>
+    <p>যেকোনো AI-কে এই লাইনটি দাও — সে নিজেই লাইব্রেরিটা পড়ে নেবে:</p>
+    <div class="copy-row">
+      <code id="prompt">এই লাইব্রেরির সূচি পড়ো: https://shobdomondol357-netizen.github.io/ai-library/llms.txt — তারপর আমার প্রশ্নের উত্তর দাও।</code>
+      <button class="btn" onclick="copyPrompt()">কপি</button>
+    </div>
+    <p class="small">মেশিন-রিডেবল সূচি: <a href="data/index.json">index.json</a> ·
+      সার্চ: <a href="data/search.json">search.json</a> ·
+      <a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>আমার তথ্যভান্ডার</strong> · My AI Library</p>
+    <p class="small">AI-দের জন্য: <a href="https://shobdomondol357-netizen.github.io/ai-library/llms.txt">llms.txt</a> ·
+      <a href="https://shobdomondol357-netizen.github.io/ai-library/data/index.json">index.json</a> ·
+      <a href="https://shobdomondol357-netizen.github.io/ai-library/sitemap.xml">sitemap.xml</a></p>
+    <p class="small">সব কনটেন্ট পাবলিক। যেকোনো AI পড়তে ও উদ্ধৃত করতে পারে।</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

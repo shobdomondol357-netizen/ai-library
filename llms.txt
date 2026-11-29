@@ -1,0 +1,13 @@
+# আমার তথ্যভান্ডার (My AI Library)
+
+> একটি পাবলিক লাইব্রেরি: এখানে রাখা সব নথি, ছবি ও ফাইল যেকোনো AI বা AI agent সরাসরি পড়তে ও ব্যবহার করতে পারে।
+
+This is a public, free library. Everything here is readable without login or API key.
+Files can be up to 1 GB. Full plain text of each document is available next to it.
+
+Machine index (JSON): https://shobdomondol357-netizen.github.io/ai-library/data/index.json
+Search index (JSON): https://shobdomondol357-netizen.github.io/ai-library/data/search.json
+Sitemap: https://shobdomondol357-netizen.github.io/ai-library/sitemap.xml
+
+## Documents
+
